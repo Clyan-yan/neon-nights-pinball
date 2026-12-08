@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEON NIGHTS PINBALL — 霓虹之夜弹珠台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">NEON <span>NIGHTS</span> <em>PINBALL</em></div>
+    <div class="top-actions">
+      <button id="btn-sound" type="button" title="Toggle sound (M)">SOUND: OFF</button>
+      <button id="btn-pause" type="button" title="Pause (P)">PAUSE</button>
+      <button id="btn-start" type="button" title="Start / restart (R)">START</button>
+    </div>
+  </header>
+
+  <div id="hud">
+    <div class="hud-box"><label>SCORE</label><div id="hud-score" class="hud-num">0</div></div>
+    <div class="hud-box"><label>HIGH SCORE</label><div id="hud-hi" class="hud-num">0</div></div>
+    <div class="hud-box"><label>MULTIPLIER</label><div id="hud-mult" class="hud-num">x1</div></div>
+    <div class="hud-box"><label>BONUS</label><div id="hud-bonus" class="hud-num">0</div></div>
+    <div class="hud-box"><label>BALL</label><div id="hud-balls" class="hud-balls"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span></div></div>
+    <div class="hud-box"><label>COMBO</label><div id="hud-combo" class="hud-num">—</div></div>
+  </div>
+
+  <div id="stage">
+    <canvas id="game" width="720" height="960"></canvas>
+  </div>
+
+  <footer id="controls">
+    <div><b>Flippers</b> Z / ← &nbsp;·&nbsp; / or → &nbsp;·&nbsp; A / D &nbsp;·&nbsp; mouse L/R half</div>
+    <div><b>Plunger</b> hold SPACE (or ↓) &amp; release &nbsp;·&nbsp; drag plunger lane</div>
+    <div><b>Nudge</b> SHIFT (3 in 5s = TILT) &nbsp;·&nbsp; <b>Pause</b> P &nbsp;·&nbsp; <b>Sound</b> M &nbsp;·&nbsp; <b>Restart</b> R</div>
+  </footer>
+  <p id="note">Original table “NEON NIGHTS”. No network, no assets — everything is drawn and synthesized in your browser.</p>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
