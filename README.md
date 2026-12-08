@@ -1,11 +1,14 @@
-[![make.fun](https://make.fun/badge/best-pinball-game-20261209-0000.svg)](https://make.fun/bounty/best-pinball-game-20261209-0000)
-[![Rank](https://make.fun/badge/best-pinball-game-20261209-0000/Clyan-yan/neon-nights-pinball/rank.svg)](https://make.fun/bounty/best-pinball-game-20261209-0000)
-[![Reward](https://make.fun/badge/best-pinball-game-20261209-0000/Clyan-yan/neon-nights-pinball/reward.svg)](https://make.fun/bounty/best-pinball-game-20261209-0000)
+[![make.fun](https://make.fun/badge/best-pinball-game-20261208-1600.svg)](https://make.fun/bounty/best-pinball-game-20261208-1600)
+[![Rank](https://make.fun/badge/best-pinball-game-20261208-1600/Clyan-yan/neon-nights-pinball/rank.svg)](https://make.fun/bounty/best-pinball-game-20261208-1600)
+[![Reward](https://make.fun/badge/best-pinball-game-20261208-1600/Clyan-yan/neon-nights-pinball/reward.svg)](https://make.fun/bounty/best-pinball-game-20261208-1600)
 
 # Neon Nights Pinball — 霓虹之夜弹珠台
 
 A complete, original pinball game built for the make.fun bounty
-**“Make the best pinball game”** ($183.50, opens 2026-12-09 00:00 CST).
+**“Make the best pinball game”** (`best-pinball-game-20261208-1600`,
+$185.20 total, 50 places paid, opens 2026-12-08 16:00 UTC / 2026-12-09
+00:00 CST, ends 2026-12-11 16:00 UTC / 2026-12-12 00:00 CST).
+Entry fee $1 USDC per account (paid once before the first entry).
 
 Neon arcade table on Canvas 2D with a self-written physics engine — no
 WebGL, no external library, no CDN, no network request. All art, names
