@@ -1,6 +1,6 @@
 // Neon Nights Pinball — "霓虹之夜弹珠台" — a complete, original pinball game for the
-// make.fun bounty "Make the best pinball game" (competition id to be filled in from the
-// bounty page once it opens, 2026-12-09 00:00 CST).
+// make.fun bounty "Make the best pinball game" (best-pinball-game-20261208-1600,
+// $185.20, 50 places, deadline 2026-12-11 16:00 UTC / 2026-12-12 00:00 CST).
 // Canvas 2D neon arcade table with a self-written physics engine — no WebGL,
 // no external library, no CDN, no network request. Flippers, pop bumpers,
 // slingshots, drop targets, rollover lanes, spinner, ramp, orbit, multiball,
